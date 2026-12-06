@@ -1,0 +1,2423 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <!-- Force UTF-8 encoding so Thai diacritics, tactical glyphs, and timers render cleanly -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ZAYRØX x VAIPERXIT — THAO SAENG | ZUM KEY ACCESS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Thai:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #04070d;
+      --surface-card: rgba(8, 15, 26, 0.95);
+      --surface-box: rgba(5, 10, 18, 0.97);
+      --line-subtle: rgba(125, 211, 252, 0.16);
+      --line-strong: rgba(56, 189, 248, 0.42);
+      --crimson-core: #38bdf8;
+      --crimson-glow: rgba(56, 189, 248, 0.46);
+      --crimson-tint: rgba(14, 116, 144, 0.34);
+      --crimson-border: rgba(56, 189, 248, 0.48);
+      --ink-main: #f0f9ff;
+      --ink-muted: #94a3b8;
+      --emerald-bg: rgba(12, 54, 32, 0.72);
+      --emerald-line: rgba(34, 197, 94, 0.62);
+      --emerald-ink: #4ade80;
+      --danger-bg: rgba(110, 22, 26, 0.65);
+      --danger-line: rgba(248, 113, 113, 0.5);
+      --danger-ink: #fecaca;
+      --white-btn: #f1f5f9;
+      --white-btn-ink: #06080c;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--bg-void);
+      color: var(--ink-main);
+      font-family: "Inter", "Noto Sans Thai", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Optional background photo (bg.jpg) with safe fallback to dark navy void + cyan glow */
+    .tactical-bg-photo {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-color: var(--bg-void);
+      background-image: url("bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .tactical-bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(14, 165, 233, 0.2), transparent 54%),
+        linear-gradient(rgba(125, 211, 252, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(125, 211, 252, 0.03) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(5, 11, 22, 0.7) 0%, rgba(3, 6, 12, 0.96) 100%);
+      background-size: cover, 28px 28px, 28px 28px, cover;
+    }
+
+    /* Top-left square ZUM badge with top-left-avatar.jpg fallback */
+    .zum-top-badge {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 30;
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      background: rgba(8, 16, 30, 0.94);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .zum-top-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .zum-top-badge .badge-fallback-label {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.9px;
+      color: #e0f2fe;
+      text-transform: uppercase;
+    }
+
+    .page-shell {
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+    }
+
+    /* Center Emblem & Brand Header */
+    .hero-header {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .emblem-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .tactical-eye-svg {
+      width: 116px;
+      height: 44px;
+      display: block;
+      filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.35));
+    }
+
+    .brand-wordmark {
+      font-size: 31px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 2.2px;
+      line-height: 1.06;
+      margin: 0 0 3px;
+      background: linear-gradient(180deg, #ffffff 0%, #bae6fd 55%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .creator-handle {
+      font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 13px;
+      color: rgba(186, 230, 253, 0.85);
+      margin-bottom: 6px;
+    }
+
+    .dev-credit-line {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #e0f2fe;
+      margin-bottom: 5px;
+    }
+
+    .hero-tagline {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: rgba(148, 163, 184, 0.72);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .mode-switch-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .zum-access-pill {
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid var(--emerald-line);
+      background: var(--emerald-bg);
+      color: var(--emerald-ink);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      cursor: pointer;
+      touch-action: manipulation;
+      pointer-events: auto;
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .zum-access-pill:active {
+      transform: scale(0.95);
+    }
+
+    .zum-access-pill.is-inactive {
+      border-color: rgba(56, 189, 248, 0.24);
+      background: rgba(10, 20, 36, 0.92);
+      color: #bae6fd;
+    }
+
+    .gen-web-pill {
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid var(--crimson-border);
+      background: rgba(9, 24, 42, 0.92);
+      color: #bae6fd;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      touch-action: manipulation;
+      pointer-events: auto;
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.15s ease;
+    }
+
+    .gen-web-pill:active {
+      transform: scale(0.95);
+    }
+
+    .gen-web-pill.is-open {
+      border-color: #38bdf8;
+      background: rgba(7, 89, 133, 0.92);
+      color: #ffffff;
+    }
+
+    /* Main Card */
+    .tactical-card {
+      position: relative;
+      z-index: 4;
+      margin-top: 14px;
+      background: var(--surface-card);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.75), 0 0 30px rgba(14, 165, 233, 0.14);
+      border-radius: 16px;
+      padding: 16px;
+      pointer-events: auto;
+    }
+
+    .card-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .card-title-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #e0f2fe;
+    }
+
+    .square-bullet {
+      width: 7px;
+      height: 7px;
+      background: #38bdf8;
+      box-shadow: 0 0 9px rgba(56, 189, 248, 0.9);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .batch-toggle-btn {
+      min-height: 32px;
+      padding: 0 10px;
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      background: rgba(10, 22, 38, 0.95);
+      color: #e0f2fe;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .batch-toggle-btn:active {
+      transform: scale(0.95);
+    }
+
+    .batch-toggle-btn.is-active {
+      border-color: var(--emerald-line);
+      background: var(--emerald-bg);
+      color: var(--emerald-ink);
+    }
+
+    /* Single & Batch Inputs */
+    .single-input-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .zum-key-input {
+      flex: 1;
+      min-width: 0;
+      min-height: 46px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(125, 211, 252, 0.2);
+      background: var(--surface-box);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .zum-key-input::placeholder {
+      font-family: "Inter", "Noto Sans Thai", sans-serif;
+      font-weight: 600;
+      color: rgba(148, 163, 184, 0.48);
+    }
+
+    .zum-key-input:focus {
+      border-color: rgba(56, 189, 248, 0.72);
+    }
+
+    .paste-key-btn {
+      min-height: 46px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      background: rgba(10, 28, 46, 0.95);
+      color: #bae6fd;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      cursor: pointer;
+      touch-action: manipulation;
+      flex-shrink: 0;
+    }
+
+    .paste-key-btn:active {
+      transform: scale(0.95);
+    }
+
+    .batch-box {
+      margin-bottom: 12px;
+    }
+
+    .batch-textarea {
+      width: 100%;
+      min-height: 92px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(125, 211, 252, 0.2);
+      background: var(--surface-box);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+      margin-bottom: 8px;
+    }
+
+    .batch-textarea::placeholder {
+      font-family: "Inter", "Noto Sans Thai", sans-serif;
+      font-weight: 600;
+      color: rgba(148, 163, 184, 0.48);
+    }
+
+    .batch-textarea:focus {
+      border-color: rgba(56, 189, 248, 0.72);
+    }
+
+    .batch-actions-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .batch-helper-note {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+
+    .batch-helper-note code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: #7dd3fc;
+      background: rgba(56, 189, 248, 0.14);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    /* Cyan-Blue Prolonged Elastic Bounce Button (เด้งสีฟ้าชัดและเด้งนานขึ้น) */
+    @keyframes coloredLongBounce {
+      0% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
+      }
+      18% {
+        opacity: 0.94;
+        transform: scale(0.91) translateY(3px);
+        box-shadow: 0 0 20px rgba(56, 189, 248, 0.62);
+      }
+      38% {
+        opacity: 1;
+        transform: scale(1.07) translateY(-5px);
+        box-shadow: 0 10px 30px rgba(14, 165, 233, 0.78);
+      }
+      58% {
+        opacity: 1;
+        transform: scale(0.96) translateY(2px);
+        box-shadow: 0 4px 18px rgba(56, 189, 248, 0.52);
+      }
+      78% {
+        opacity: 1;
+        transform: scale(1.03) translateY(-2px);
+        box-shadow: 0 8px 24px rgba(56, 189, 248, 0.6);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
+      }
+    }
+
+    .crimson-bounce-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #7dd3fc;
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 55%, #075985 100%);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+      cursor: pointer;
+      touch-action: manipulation;
+      will-change: transform, opacity, box-shadow;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.18s ease;
+    }
+
+    .crimson-bounce-btn:active {
+      transform: scale(0.92);
+      filter: brightness(1.14);
+    }
+
+    .crimson-bounce-btn.is-bouncing {
+      animation: coloredLongBounce 0.92s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    /* Cyan VAIPERXIT Panel matching image_45daa0.jpg structure */
+    .viper-header-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .viper-mini-brand {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      color: #f0f9ff;
+      text-transform: uppercase;
+    }
+
+    .viper-mini-brand .x-blue {
+      color: #38bdf8;
+    }
+
+    .viper-online-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(7, 26, 44, 0.92);
+      color: #7dd3fc;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .viper-panel-box {
+      background:
+        radial-gradient(circle at 50% 24%, rgba(14, 165, 233, 0.24), transparent 64%),
+        linear-gradient(180deg, rgba(8, 25, 44, 0.96) 0%, rgba(6, 13, 24, 0.99) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      border-radius: 16px;
+      padding: 16px 14px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .viper-panel-heading {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #ffffff;
+      margin: 0;
+    }
+
+    .viper-panel-heading .x-red {
+      color: #38bdf8;
+    }
+
+    .viper-panel-sub {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      color: rgba(125, 211, 252, 0.8);
+      text-transform: uppercase;
+      margin-top: 3px;
+      margin-bottom: 14px;
+    }
+
+    .power-ring-btn {
+      width: 124px;
+      height: 124px;
+      margin: 0 auto 12px;
+      border-radius: 999px;
+      border: 2px solid rgba(56, 189, 248, 0.75);
+      background: radial-gradient(circle at 50% 50%, rgba(2, 132, 199, 0.36) 0%, rgba(7, 19, 34, 0.97) 72%);
+      box-shadow: 0 0 28px rgba(56, 189, 248, 0.4), inset 0 0 20px rgba(56, 189, 248, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+    }
+
+    .power-ring-btn:active {
+      transform: scale(0.92);
+      box-shadow: 0 0 38px rgba(56, 189, 248, 0.68);
+    }
+
+    .power-ring-inner {
+      width: 92px;
+      height: 92px;
+      border-radius: 999px;
+      border: 1.5px dashed rgba(125, 211, 252, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .viper-tap-title {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #f0f9ff;
+      text-transform: uppercase;
+    }
+
+    .viper-tap-hint {
+      font-size: 11px;
+      color: #bae6fd;
+      margin-top: 3px;
+    }
+
+    .viper-download-bar {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      background: linear-gradient(180deg, rgba(11, 28, 48, 0.96) 0%, rgba(7, 15, 27, 0.98) 100%);
+      color: #f0f9ff;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .viper-download-bar:active {
+      transform: scale(0.97);
+    }
+
+    .viper-section-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #e0f2fe;
+      margin-bottom: 8px;
+    }
+
+    .viper-section-bar {
+      width: 3px;
+      height: 14px;
+      border-radius: 2px;
+      background: #38bdf8;
+      box-shadow: 0 0 8px rgba(56, 189, 248, 0.8);
+      display: inline-block;
+    }
+
+    .viper-toggles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .viper-feature-card {
+      background: rgba(8, 17, 30, 0.96);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 12px;
+      padding: 10px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      touch-action: manipulation;
+      text-align: left;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .viper-feature-card.is-on {
+      border-color: rgba(56, 189, 248, 0.72);
+      background: rgba(12, 36, 62, 0.96);
+    }
+
+    .viper-feature-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #f8fafc;
+      line-height: 1.25;
+    }
+
+    .viper-feature-sub {
+      font-size: 9.5px;
+      color: #7dd3fc;
+      margin-top: 2px;
+      line-height: 1.2;
+    }
+
+    .viper-switch-track {
+      width: 34px;
+      height: 19px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.95);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .viper-feature-card.is-on .viper-switch-track {
+      background: #0284c7;
+      border-color: #7dd3fc;
+    }
+
+    .viper-switch-thumb {
+      width: 13px;
+      height: 13px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      transform: translateX(0);
+      transition: transform 0.16s ease, background-color 0.16s ease;
+    }
+
+    .viper-feature-card.is-on .viper-switch-thumb {
+      transform: translateX(15px);
+      background: #ffffff;
+    }
+
+    .viper-link-banner {
+      display: block;
+      width: 100%;
+      margin-top: 8px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      background: rgba(9, 22, 38, 0.94);
+      color: #7dd3fc;
+      font-size: 11px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      word-break: break-all;
+      cursor: pointer;
+    }
+
+    /* Active Session View */
+    .session-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .session-live-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: #e0f2fe;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #38bdf8;
+      box-shadow: 0 0 9px rgba(56, 189, 248, 0.85);
+      flex-shrink: 0;
+    }
+
+    .session-btns {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+    }
+
+    .exit-session-btn {
+      min-height: 32px;
+      padding: 0 9px;
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.26);
+      background: #0d1d31;
+      color: #f0f9ff;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+      white-space: nowrap;
+    }
+
+    .exit-session-btn:active {
+      transform: scale(0.95);
+    }
+
+    .logout-session-btn {
+      min-height: 32px;
+      padding: 0 9px;
+      border-radius: 7px;
+      border: 1px solid var(--danger-line);
+      background: var(--danger-bg);
+      color: var(--danger-ink);
+      font-size: 10.5px;
+      font-weight: 800;
+      cursor: pointer;
+      touch-action: manipulation;
+      white-space: nowrap;
+    }
+
+    .logout-session-btn:active {
+      transform: scale(0.95);
+    }
+
+    .dark-readout-box {
+      background: var(--surface-box);
+      border: 1px solid rgba(56, 189, 248, 0.16);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .readout-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      color: rgba(148, 163, 184, 0.82);
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .readout-key-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: clamp(14px, 4.3vw, 16.5px);
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      color: #ffffff;
+      word-break: break-all;
+      margin-bottom: 6px;
+    }
+
+    .key-source-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 5px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(7, 89, 133, 0.36);
+      color: #bae6fd;
+      font-size: 10.5px;
+      font-weight: 800;
+    }
+
+    .readout-clock-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: clamp(19px, 5.8vw, 24px);
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      color: #7dd3fc;
+      white-space: nowrap;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .expired-alert {
+      display: none;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--danger-line);
+      background: var(--danger-bg);
+      color: #fecaca;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .expired-alert.is-visible {
+      display: block;
+    }
+
+    .validation-error-box {
+      display: none;
+      margin-bottom: 10px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--danger-line);
+      background: var(--danger-bg);
+      color: #fecaca;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .validation-error-box.is-visible {
+      display: block;
+    }
+
+    .zum-key-input.is-invalid,
+    .batch-textarea.is-invalid {
+      border-color: var(--danger-line);
+    }
+
+    /* Generator Modal (เว็บสุ่มคีย์) */
+    .gen-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      background: rgba(3, 7, 14, 0.86);
+    }
+
+    .gen-backdrop.is-open {
+      display: flex;
+    }
+
+    .gen-card {
+      width: 100%;
+      max-width: 420px;
+      max-height: calc(100vh - 28px);
+      overflow-y: auto;
+      background: var(--surface-card);
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .gen-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .gen-title {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.9px;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .gen-close-btn {
+      min-height: 32px;
+      padding: 0 10px;
+      border-radius: 7px;
+      border: 1px solid var(--line-subtle);
+      background: #0d1d31;
+      color: #e0f2fe;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .preset-dur-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .preset-dur-btn {
+      min-height: 32px;
+      padding: 4px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--line-subtle);
+      background: var(--surface-box);
+      color: #cbd5e1;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .preset-dur-btn:active {
+      transform: scale(0.95);
+    }
+
+    .preset-dur-btn.is-active {
+      border-color: #38bdf8;
+      background: rgba(7, 89, 133, 0.48);
+      color: #ffffff;
+    }
+
+    .custom-unit-row {
+      display: grid;
+      grid-template-columns: 1fr 82px auto;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .custom-val-input {
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 7px;
+      border: 1px solid var(--line-subtle);
+      background: var(--surface-box);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      outline: none;
+      width: 100%;
+    }
+
+    .custom-unit-select {
+      min-height: 36px;
+      padding: 0 6px;
+      border-radius: 7px;
+      border: 1px solid var(--line-subtle);
+      background: var(--surface-box);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      outline: none;
+      width: 100%;
+    }
+
+    .apply-unit-btn {
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 7px;
+      border: 1px solid rgba(56, 189, 248, 0.48);
+      background: rgba(7, 89, 133, 0.4);
+      color: #bae6fd;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      touch-action: manipulation;
+      white-space: nowrap;
+    }
+
+    .gen-action-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .gen-share-box {
+      margin-top: 8px;
+      margin-bottom: 10px;
+      background: var(--surface-box);
+      border: 1px solid rgba(56, 189, 248, 0.26);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .gen-share-input {
+      width: 100%;
+      min-height: 36px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid rgba(125, 211, 252, 0.16);
+      background: rgba(8, 17, 30, 0.96);
+      color: #7dd3fc;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      outline: none;
+      margin-top: 6px;
+    }
+
+    .gen-sec-btn {
+      min-height: 38px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      background: rgba(10, 26, 44, 0.95);
+      color: #f0f9ff;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .gen-sec-btn:active {
+      transform: scale(0.95);
+    }
+
+    /* Footer Credit */
+    .footer-credit {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #bae6fd;
+    }
+
+    .footer-credit strong {
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    /* Toast */
+    .toast-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      background: rgba(9, 24, 42, 0.97);
+      color: #f0f9ff;
+      border: 1px solid rgba(56, 189, 248, 0.52);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.16s ease;
+      z-index: 60;
+      white-space: nowrap;
+      max-width: calc(100vw - 24px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast-bar.is-shown {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="tactical-bg-photo" aria-hidden="true"></div>
+  <div class="tactical-bg-grid" aria-hidden="true"></div>
+
+  <!-- Top-left square ZUM badge with top-left-avatar.jpg fallback -->
+  <div id="zumBadgeBox" class="zum-top-badge" aria-label="ZUM badge">
+    <img
+      id="zumBadgeImg"
+      src="top-left-avatar.jpg"
+      alt="ZUM"
+      onerror="this.style.display='none'; document.getElementById('zumFallbackText').style.display='inline';"
+    />
+    <span id="zumFallbackText" class="badge-fallback-label">ZUM</span>
+  </div>
+
+  <main class="page-shell">
+    <!-- Center Emblem & Brand Header -->
+    <header class="hero-header">
+      <div class="emblem-wrap">
+        <svg class="tactical-eye-svg" viewBox="0 0 140 54" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 18L44 9H96L130 20L103 43H37L10 18Z" stroke="#7dd3fc" stroke-width="2.2" fill="#071628" />
+          <path d="M25 22H115L96 36H44L25 22Z" fill="#38bdf8" fill-opacity="0.24" stroke="#bae6fd" stroke-width="1.5" />
+          <circle cx="70" cy="28" r="5.5" fill="#38bdf8" />
+        </svg>
+      </div>
+
+      <h1 class="brand-wordmark">ZAYRØX</h1>
+      <div class="creator-handle">by Vaiperx28</div>
+      <div class="dev-credit-line">DEV BY THAO SAENG • ผู้พัฒนา: Thao Saeng</div>
+      <div class="hero-tagline">NO ACCOUNT. NO PASSWORD. JUST YOUR KEY.</div>
+
+      <div class="mode-switch-row">
+        <button type="button" id="zumAccessPillBtn" class="zum-access-pill">ZUM KEY ACCESS / ซุมคีย์</button>
+        <button type="button" id="openGenPillBtn" class="gen-web-pill">เว็บสุ่มคีย์</button>
+      </div>
+    </header>
+
+    <!-- Main Tactical Card -->
+    <section class="tactical-card" aria-label="ZUM ACCESS KEY">
+      <div id="expiredAlertBox" class="expired-alert" role="alert">
+        หมดเวลาตามคีย์แล้ว (00:00:00) — ระบบกลับสู่หน้าใส่คีย์อัตโนมัติ กรุณากรอกหรือวางคีย์ใหม่อีกครั้ง
+      </div>
+
+      <div id="validationErrorBox" class="validation-error-box" role="alert">
+        กรุณากรอกหรือวางคีย์ที่ถูกต้องก่อนใช้งาน
+      </div>
+
+      <!-- ENTRY VIEW (Single Key + Batch Multi-Key) -->
+      <div id="entryModeView">
+        <div class="card-header-bar">
+          <span class="card-title-group">
+            <span class="square-bullet"></span>
+            <span>ZUM ACCESS KEY</span>
+          </span>
+          <button type="button" id="toggleBatchModeBtn" class="batch-toggle-btn">ใส่หลายคีย์ทีเดียว</button>
+        </div>
+
+        <!-- Single Key Mode -->
+        <div id="singleKeySubMode">
+          <div class="single-input-row">
+            <input
+              type="text"
+              id="singleKeyInput"
+              class="zum-key-input"
+              placeholder="กรอกคีย์ของซุมที่นี่..."
+              autocomplete="off"
+              autocapitalize="characters"
+              spellcheck="false"
+            />
+            <button type="button" id="singlePasteBtn" class="paste-key-btn">PASTE</button>
+          </div>
+
+          <button type="button" id="singleUnlockBtn" class="crimson-bounce-btn">
+            UNLOCK / ใช้งานคีย์
+          </button>
+        </div>
+
+        <!-- Batch Multi-Key Mode -->
+        <div id="batchKeySubMode" class="batch-box" style="display: none;">
+          <div class="batch-helper-note">
+            คีย์แต่ละอันกำหนดเวลาของตัวเอง เช่น <code>ZUM-XXXX-7M</code>, <code>ZUM-XXXX|7h</code>, <code>ZUM-XXXX@7d</code>, <code>ZUM-XXXX:30s</code> หรือ <code>07:00:00</code>
+          </div>
+          <textarea
+            id="batchKeyTextarea"
+            class="batch-textarea"
+            placeholder="วางหรือพิมพ์หลายคีย์ คั่นด้วยบรรทัดหรือจุลภาค (เช่น ZUM-A1B2-7M, ZUM-C3D4-7H)..."
+            spellcheck="false"
+          ></textarea>
+          <div class="batch-actions-row">
+            <button type="button" id="batchPasteBtn" class="paste-key-btn" style="flex: 0 0 auto;">PASTE</button>
+            <button type="button" id="batchUnlockBtn" class="crimson-bounce-btn" style="flex: 1; min-height: 44px;">
+              UNLOCK / ใช้งานคีย์
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIVE SESSION VIEW (Driven strictly by the active key's duration + VAIPERXIT panel) -->
+      <div id="activeSessionView" style="display: none;">
+        <div class="session-top-bar">
+          <span class="session-live-left">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>SYSTEM ONLINE // ACTIVE</span>
+          </span>
+          <div class="session-btns">
+            <button type="button" id="backToKeyEntryBtn" class="exit-session-btn">ออก / กลับไปหน้าใส่คีย์ใหม่</button>
+            <button type="button" id="logoutSessionBtn" class="logout-session-btn">LOGOUT</button>
+          </div>
+        </div>
+
+        <div class="dark-readout-box">
+          <div class="readout-label">ACTIVE ZUM KEY (คีย์ที่กำลังใช้งาน)</div>
+          <div id="sessionKeyDisplay" class="readout-key-val">ZUM-TJGB-LADY-CRE7-7M</div>
+          <span id="sessionKeySourceBadge" class="key-source-pill">กำหนดเวลาจากคีย์: 7 นาที (00:07:00)</span>
+        </div>
+
+        <div class="dark-readout-box">
+          <div class="readout-label">SESSION TIME (เวลาเชื่อมต่อจากคีย์)</div>
+          <div id="sessionClockDisplay" class="readout-clock-val">00:07:00</div>
+        </div>
+
+        <!-- Cyan VAIPERXIT Panel matching image_45daa0.jpg structure -->
+        <div class="viper-header-strip">
+          <span class="viper-mini-brand">VAIPER<span class="x-blue">X</span></span>
+          <span class="viper-online-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>SYSTEM ONLINE</span>
+          </span>
+        </div>
+
+        <div class="viper-panel-box">
+          <h2 class="viper-panel-heading">VAIPER<span class="x-red">X</span>IT</h2>
+          <div class="viper-panel-sub">PREMIUM MOBILE PANEL</div>
+
+          <button type="button" id="launchViperPortalBtn" class="power-ring-btn" aria-label="เปิดหน้า VAIPERXIT">
+            <span class="power-ring-inner">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2v10" />
+                <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
+              </svg>
+            </span>
+          </button>
+
+          <div class="viper-tap-title">TAP TO OPEN GAME</div>
+          <div class="viper-tap-hint">กดปุ่ม Power เพื่อเรียกเปิด Free Fire / หน้า VaiperXIT</div>
+
+          <button type="button" id="openPortalDirectLinkBtn" class="viper-link-banner">
+            https://djton142547-cpu.github.io/VaiperXIT/
+          </button>
+        </div>
+
+        <button type="button" id="downloadViperFileBtn" class="viper-download-bar">
+          <span>↓</span>
+          <span>ดาวน์โหลดไฟล์ VaiperXXIT</span>
+        </button>
+
+        <div class="viper-section-label">
+          <span class="viper-section-bar" aria-hidden="true"></span>
+          <span>ฟังก์ชันหลัก</span>
+        </div>
+
+        <div class="viper-toggles-grid" id="viperFeaturesGrid">
+          <button type="button" class="viper-feature-card" data-feature="Aim Assist UI">
+            <div>
+              <div class="viper-feature-title">ดูดหัว</div>
+              <div class="viper-feature-sub">Aim Assist UI</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+
+          <button type="button" class="viper-feature-card" data-feature="Drag Assist UI">
+            <div>
+              <div class="viper-feature-title">ช่วยลากหัว</div>
+              <div class="viper-feature-sub">Drag Assist UI</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+
+          <button type="button" class="viper-feature-card" data-feature="Touch Response">
+            <div>
+              <div class="viper-feature-title">จอไว</div>
+              <div class="viper-feature-sub">Touch Response</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+
+          <button type="button" class="viper-feature-card" data-feature="Smooth Display">
+            <div>
+              <div class="viper-feature-title">ความสมูท</div>
+              <div class="viper-feature-sub">Smooth Display</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+
+          <button type="button" class="viper-feature-card" data-feature="Crosshair UI">
+            <div>
+              <div class="viper-feature-title">ปรับแต่งเป้า</div>
+              <div class="viper-feature-sub">Crosshair UI</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+
+          <button type="button" class="viper-feature-card" data-feature="Low Latency UI">
+            <div>
+              <div class="viper-feature-title">ลดความหน่วง</div>
+              <div class="viper-feature-sub">Low Latency UI</div>
+            </div>
+            <span class="viper-switch-track" aria-hidden="true"><span class="viper-switch-thumb"></span></span>
+          </button>
+        </div>
+
+        <button type="button" id="copyActiveKeyBtn" class="crimson-bounce-btn">
+          คัดลอกคีย์ที่ใช้งาน (COPY ACTIVE KEY)
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer-credit">
+      DEV BY <strong>THAO SAENG</strong> • ผู้พัฒนา: <strong>Thao Saeng</strong>
+    </footer>
+  </main>
+
+  <!-- KEY GENERATOR MODAL (เว็บสุ่มคีย์) -->
+  <div id="genModalBackdrop" class="gen-backdrop" role="dialog" aria-modal="true" aria-labelledby="genModalTitle">
+    <div class="gen-card">
+      <div class="gen-top">
+        <span id="genModalTitle" class="gen-title">เว็บสุ่มคีย์ • EMBED KEY DURATION</span>
+        <button type="button" id="closeGenModalBtn" class="gen-close-btn">ปิด</button>
+      </div>
+
+      <div class="preset-dur-grid" aria-label="ตัวเลือกเวลาที่ฝังในคีย์">
+        <button type="button" class="preset-dur-btn" data-tag="30S" data-sec="30">30s</button>
+        <button type="button" class="preset-dur-btn is-active" data-tag="7M" data-sec="420">7m</button>
+        <button type="button" class="preset-dur-btn" data-tag="1H" data-sec="3600">1h</button>
+        <button type="button" class="preset-dur-btn" data-tag="7H" data-sec="25200">7h</button>
+        <button type="button" class="preset-dur-btn" data-tag="1D" data-sec="86400">1d</button>
+        <button type="button" class="preset-dur-btn" data-tag="7D" data-sec="604800">7d</button>
+        <button type="button" class="preset-dur-btn" data-tag="30D" data-sec="2592000">30d</button>
+        <button type="button" class="preset-dur-btn" data-tag="90D" data-sec="7776000">90d</button>
+      </div>
+
+      <div class="custom-unit-row">
+        <input
+          type="number"
+          id="customDurNumber"
+          class="custom-val-input"
+          min="1"
+          max="3650"
+          value="7"
+          aria-label="จำนวนเวลา"
+        />
+        <select id="customDurUnit" class="custom-unit-select" aria-label="หน่วยเวลา">
+          <option value="s">s (วิ)</option>
+          <option value="m">m (นาที)</option>
+          <option value="h" selected>h (ชม.)</option>
+          <option value="d">d (วัน)</option>
+        </select>
+        <button type="button" id="applyCustomDurBtn" class="apply-unit-btn">ฝังเวลา</button>
+      </div>
+
+      <div class="dark-readout-box">
+        <div class="readout-label">GENERATED KEY (คีย์กำหนดเวลาในตัว)</div>
+        <div id="generatedKeyDisplay" class="readout-key-val">ZUM-TJGB-LADY-CRE7-7M</div>
+        <span id="generatedKeyInfoBadge" class="key-source-pill">เวลาในคีย์: 7 นาที (00:07:00)</span>
+      </div>
+
+      <div class="gen-action-pair">
+        <button type="button" id="rollNewKeyBtn" class="gen-sec-btn">สุ่มคีย์ใหม่</button>
+        <button type="button" id="sendKeyToAccessBtn" class="gen-sec-btn">ส่งไป ZUM ACCESS KEY</button>
+      </div>
+
+      <div class="gen-share-box">
+        <div class="readout-label">SHAREABLE KEY LINK (ลิงก์คีย์กำหนดเวลา)</div>
+        <input
+          type="text"
+          id="generatedKeyLinkInput"
+          class="gen-share-input"
+          readonly
+          aria-label="ลิงก์สำหรับแชร์คีย์กำหนดเวลา"
+        />
+        <div class="gen-action-pair" style="margin-top: 8px; margin-bottom: 0;">
+          <button type="button" id="copyGeneratedLinkBtn" class="gen-sec-btn">คัดลอกลิงก์คีย์</button>
+          <button type="button" id="openGeneratedLinkBtn" class="gen-sec-btn">เปิดลิงก์คีย์</button>
+        </div>
+      </div>
+
+      <button type="button" id="copyGeneratedKeyBtn" class="crimson-bounce-btn">
+        คัดลอกคีย์ที่สุ่มได้ (COPY KEY)
+      </button>
+    </div>
+  </div>
+
+  <div id="toastBar" class="toast-bar" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var KEY_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+      var MAX_SECONDS = 315360000; // ~10 years safety cap
+      var STORAGE_KEY = "ZAYROX_THAO_SAENG_KEY_SESSION_V2";
+      var GENERATED_KEYS_REGISTRY_KEY = "ZAYROX_THAO_SAENG_ISSUED_KEYS_V2";
+      var TARGET_PORTAL_URL = "https://djton142547-cpu.github.io/VaiperXIT/";
+
+      var state = {
+        viewMode: "entry", // "entry" | "session"
+        batchMode: false,
+        generatorOpen: false,
+        activeKey: "",
+        activeSourceLabel: "",
+        remainingSeconds: 420,
+        targetEndTimeMs: null,
+        running: false,
+        tickerId: null,
+        genSec: 420,
+        genTag: "7M",
+        generatedKey: "",
+        issuedKeys: {} // { [normalizedKey]: { seconds: number, tag: string, createdAt: number } }
+      };
+
+      var el = {
+        zumAccessPillBtn: document.getElementById("zumAccessPillBtn"),
+        openGenPillBtn: document.getElementById("openGenPillBtn"),
+        expiredAlertBox: document.getElementById("expiredAlertBox"),
+        validationErrorBox: document.getElementById("validationErrorBox"),
+        entryModeView: document.getElementById("entryModeView"),
+        toggleBatchModeBtn: document.getElementById("toggleBatchModeBtn"),
+        singleKeySubMode: document.getElementById("singleKeySubMode"),
+        singleKeyInput: document.getElementById("singleKeyInput"),
+        singlePasteBtn: document.getElementById("singlePasteBtn"),
+        singleUnlockBtn: document.getElementById("singleUnlockBtn"),
+        batchKeySubMode: document.getElementById("batchKeySubMode"),
+        batchKeyTextarea: document.getElementById("batchKeyTextarea"),
+        batchPasteBtn: document.getElementById("batchPasteBtn"),
+        batchUnlockBtn: document.getElementById("batchUnlockBtn"),
+        activeSessionView: document.getElementById("activeSessionView"),
+        backToKeyEntryBtn: document.getElementById("backToKeyEntryBtn"),
+        logoutSessionBtn: document.getElementById("logoutSessionBtn"),
+        sessionKeyDisplay: document.getElementById("sessionKeyDisplay"),
+        sessionKeySourceBadge: document.getElementById("sessionKeySourceBadge"),
+        sessionClockDisplay: document.getElementById("sessionClockDisplay"),
+        launchViperPortalBtn: document.getElementById("launchViperPortalBtn"),
+        openPortalDirectLinkBtn: document.getElementById("openPortalDirectLinkBtn"),
+        downloadViperFileBtn: document.getElementById("downloadViperFileBtn"),
+        copyActiveKeyBtn: document.getElementById("copyActiveKeyBtn"),
+        genModalBackdrop: document.getElementById("genModalBackdrop"),
+        closeGenModalBtn: document.getElementById("closeGenModalBtn"),
+        customDurNumber: document.getElementById("customDurNumber"),
+        customDurUnit: document.getElementById("customDurUnit"),
+        applyCustomDurBtn: document.getElementById("applyCustomDurBtn"),
+        generatedKeyDisplay: document.getElementById("generatedKeyDisplay"),
+        generatedKeyInfoBadge: document.getElementById("generatedKeyInfoBadge"),
+        generatedKeyLinkInput: document.getElementById("generatedKeyLinkInput"),
+        copyGeneratedLinkBtn: document.getElementById("copyGeneratedLinkBtn"),
+        openGeneratedLinkBtn: document.getElementById("openGeneratedLinkBtn"),
+        rollNewKeyBtn: document.getElementById("rollNewKeyBtn"),
+        sendKeyToAccessBtn: document.getElementById("sendKeyToAccessBtn"),
+        copyGeneratedKeyBtn: document.getElementById("copyGeneratedKeyBtn"),
+        toastBar: document.getElementById("toastBar")
+      };
+
+      var toastTimer = null;
+
+      function showToast(message) {
+        if (!el.toastBar) return;
+        el.toastBar.textContent = message;
+        el.toastBar.classList.add("is-shown");
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+        }
+        toastTimer = setTimeout(function () {
+          el.toastBar.classList.remove("is-shown");
+        }, 2300);
+      }
+
+      // Attach both click and mobile touch tap safely without blocking inputs or double-firing
+      function attachTapHandler(target, handler) {
+        if (!target || typeof handler !== "function") return;
+        var lastTouchFire = 0;
+
+        target.addEventListener("touchend", function (e) {
+          if (e.cancelable) {
+            e.preventDefault();
+          }
+          lastTouchFire = Date.now();
+          try {
+            handler(e);
+          } catch (err) {
+            showToast("เกิดข้อผิดพลาดระหว่างการทำงาน");
+          }
+        }, { passive: false });
+
+        target.addEventListener("click", function (e) {
+          if (Date.now() - lastTouchFire < 450) {
+            return;
+          }
+          try {
+            handler(e);
+          } catch (err) {
+            showToast("เกิดข้อผิดพลาดระหว่างการทำงาน");
+          }
+        });
+      }
+
+      // Prolonged colored bounce feedback for primary & copy buttons
+      function bounceButton(btn) {
+        if (!btn) return;
+        btn.classList.remove("is-bouncing");
+        void btn.offsetWidth;
+        btn.classList.add("is-bouncing");
+        setTimeout(function () {
+          btn.classList.remove("is-bouncing");
+        }, 950);
+      }
+
+      function showKeyValidationError(message, markInputInvalid) {
+        if (el.validationErrorBox) {
+          el.validationErrorBox.textContent = message;
+          el.validationErrorBox.classList.add("is-visible");
+        }
+        if (markInputInvalid) {
+          if (state.batchMode && el.batchKeyTextarea) {
+            el.batchKeyTextarea.classList.add("is-invalid");
+          } else if (el.singleKeyInput) {
+            el.singleKeyInput.classList.add("is-invalid");
+          }
+        }
+        showToast(message);
+      }
+
+      function clearKeyValidationError() {
+        if (el.validationErrorBox) {
+          el.validationErrorBox.classList.remove("is-visible");
+        }
+        if (el.singleKeyInput) {
+          el.singleKeyInput.classList.remove("is-invalid");
+        }
+        if (el.batchKeyTextarea) {
+          el.batchKeyTextarea.classList.remove("is-invalid");
+        }
+      }
+
+      function clampDurationSeconds(sec) {
+        var num = Math.floor(Number(sec));
+        if (!Number.isFinite(num) || num < 1) {
+          return 1;
+        }
+        if (num > MAX_SECONDS) {
+          return MAX_SECONDS;
+        }
+        return num;
+      }
+
+      // Parse duration tokens like "30s", "7m", "1h", "7h", "1d", "7d", "30d", "90d", "999h", "07:00:00"
+      function parseUnitDuration(rawToken) {
+        if (!rawToken) return null;
+        var clean = String(rawToken).trim().toLowerCase();
+        if (!clean) return null;
+
+        var hmsMatch = clean.match(/^(\d{1,3}):([0-5]?\d):([0-5]?\d)$/);
+        if (hmsMatch) {
+          var hh = parseInt(hmsMatch[1], 10);
+          var mm = parseInt(hmsMatch[2], 10);
+          var ss = parseInt(hmsMatch[3], 10);
+          var totalHms = hh * 3600 + mm * 60 + ss;
+          return totalHms > 0 ? clampDurationSeconds(totalHms) : null;
+        }
+
+        var unitMatch = clean.match(/^(\d{1,6})\s*(s|sec|secs|second|seconds|m|min|mins|minute|minutes|h|hr|hrs|hour|hours|d|day|days)$/);
+        if (!unitMatch) return null;
+
+        var amount = parseInt(unitMatch[1], 10);
+        if (!Number.isFinite(amount) || amount <= 0) return null;
+
+        var unit = unitMatch[2];
+        var mult = 1;
+        if (unit === "m" || unit.indexOf("min") === 0) {
+          mult = 60;
+        } else if (unit === "h" || unit.indexOf("hr") === 0 || unit.indexOf("hour") === 0) {
+          mult = 3600;
+        } else if (unit === "d" || unit.indexOf("day") === 0) {
+          mult = 86400;
+        }
+
+        return clampDurationSeconds(amount * mult);
+      }
+
+      // Extract explicit duration embedded inside a key string (e.g. ZUM-XXXX-7H, ZUM-XXXX|7m, ZUM-XXXX@7d)
+      function extractDurationFromKey(rawKey) {
+        if (!rawKey) return { seconds: null, explicit: false };
+        var text = String(rawKey).trim();
+        if (!text) return { seconds: null, explicit: false };
+
+        var hmsInKey = text.match(/(?:^|[-_|:~@\s#])(\d{1,3}:[0-5]\d:[0-5]\d)$/i);
+        if (hmsInKey) {
+          var hmsSec = parseUnitDuration(hmsInKey[1]);
+          if (hmsSec !== null) {
+            return { seconds: hmsSec, explicit: true };
+          }
+        }
+
+        var suffixMatch = text.match(/(?:[-_|:~@\s#]+|\()(\d{1,6}\s*(?:s|sec|secs|second|seconds|m|min|mins|minute|minutes|h|hr|hrs|hour|hours|d|day|days))\)?$/i);
+        if (suffixMatch) {
+          var sec = parseUnitDuration(suffixMatch[1]);
+          if (sec !== null) {
+            return { seconds: sec, explicit: true };
+          }
+        }
+
+        return { seconds: null, explicit: false };
+      }
+
+      function formatCompactTag(seconds) {
+        var s = clampDurationSeconds(seconds);
+        if (s % 86400 === 0) return (s / 86400) + "D";
+        if (s % 3600 === 0) return (s / 3600) + "H";
+        if (s % 60 === 0) return (s / 60) + "M";
+        return s + "S";
+      }
+
+      function formatThaiDurationLabel(seconds) {
+        var s = clampDurationSeconds(seconds);
+        if (s % 86400 === 0) return (s / 86400) + " วัน";
+        if (s % 3600 === 0) return (s / 3600) + " ชั่วโมง";
+        if (s % 60 === 0) return (s / 60) + " นาที";
+        return s + " วินาที";
+      }
+
+      function formatCountdownHMS(totalSeconds) {
+        var safe = Math.max(0, Math.floor(Number(totalSeconds) || 0));
+        var hours = Math.floor(safe / 3600);
+        var mins = Math.floor((safe % 3600) / 60);
+        var secs = safe % 60;
+        var hhStr = hours < 100 ? String(hours).padStart(2, "0") : String(hours);
+        var mmStr = String(mins).padStart(2, "0");
+        var ssStr = String(secs).padStart(2, "0");
+        return hhStr + ":" + mmStr + ":" + ssStr;
+      }
+
+      function normalizeKeyDisplay(raw) {
+        return String(raw || "").trim().toUpperCase();
+      }
+
+      // Persist & load keys created inside เว็บสุ่มคีย์ so only generator-issued keys can unlock
+      function loadIssuedKeysRegistry() {
+        try {
+          var raw = localStorage.getItem(GENERATED_KEYS_REGISTRY_KEY);
+          if (!raw) return;
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state.issuedKeys = parsed;
+          }
+        } catch (err) {
+          state.issuedKeys = {};
+        }
+      }
+
+      function saveIssuedKeysRegistry() {
+        try {
+          localStorage.setItem(GENERATED_KEYS_REGISTRY_KEY, JSON.stringify(state.issuedKeys));
+        } catch (err) {
+          // Ignore storage quota/private mode errors safely
+        }
+      }
+
+      function registerGeneratedKey(keyText, durationSec, tagText) {
+        var normalized = normalizeKeyDisplay(keyText);
+        if (!normalized) return;
+        var clamped = clampDurationSeconds(durationSec);
+        state.issuedKeys[normalized] = {
+          seconds: clamped,
+          tag: String(tagText || formatCompactTag(clamped)).toUpperCase(),
+          createdAt: Date.now()
+        };
+        saveIssuedKeysRegistry();
+      }
+
+      function randomSegment(length) {
+        var out = "";
+        for (var i = 0; i < length; i++) {
+          var idx = Math.floor(Math.random() * KEY_CHARS.length);
+          out += KEY_CHARS.charAt(idx);
+        }
+        return out;
+      }
+
+      function generateKeyWithDurationTag(tag) {
+        var cleanTag = String(tag || "7M").trim().toUpperCase().replace(/[^0-9A-Z]/g, "") || "7M";
+        return "ZUM-" + randomSegment(4) + "-" + randomSegment(4) + "-" + randomSegment(4) + "-" + cleanTag;
+      }
+
+      // Build shareable URL embedding the issued key and its explicit duration tag
+      function buildShareableKeyLink(keyText, durationSec) {
+        var normalized = normalizeKeyDisplay(keyText);
+        var clamped = clampDurationSeconds(durationSec);
+        var tag = formatCompactTag(clamped);
+        var baseUrl = "";
+        try {
+          if (window.location && window.location.href && window.location.protocol !== "blob:") {
+            var parsed = new URL(window.location.href);
+            parsed.searchParams.set("zum_key", normalized);
+            parsed.searchParams.set("dur", tag);
+            baseUrl = parsed.toString();
+          }
+        } catch (err) {
+          baseUrl = "";
+        }
+        if (!baseUrl) {
+          baseUrl = "?zum_key=" + encodeURIComponent(normalized) + "&dur=" + encodeURIComponent(tag);
+        }
+        return baseUrl;
+      }
+
+      function syncGeneratedKeyView() {
+        if (!state.generatedKey) {
+          state.generatedKey = generateKeyWithDurationTag(state.genTag);
+        }
+        registerGeneratedKey(state.generatedKey, state.genSec, state.genTag);
+        if (el.generatedKeyDisplay) {
+          el.generatedKeyDisplay.textContent = state.generatedKey;
+        }
+        if (el.generatedKeyInfoBadge) {
+          el.generatedKeyInfoBadge.textContent =
+            "เวลาในคีย์: " + formatThaiDurationLabel(state.genSec) + " (" + formatCountdownHMS(state.genSec) + ")";
+        }
+        if (el.generatedKeyLinkInput) {
+          el.generatedKeyLinkInput.value = buildShareableKeyLink(state.generatedKey, state.genSec);
+        }
+      }
+
+      function rollGeneratedKey() {
+        state.generatedKey = generateKeyWithDurationTag(state.genTag);
+        syncGeneratedKeyView();
+      }
+
+      function setGeneratorDuration(seconds, explicitTag) {
+        var clamped = clampDurationSeconds(seconds);
+        state.genSec = clamped;
+        state.genTag = (explicitTag ? String(explicitTag).trim().toUpperCase() : formatCompactTag(clamped));
+        var buttons = document.querySelectorAll(".preset-dur-btn");
+        for (var i = 0; i < buttons.length; i++) {
+          var btnSec = parseInt(buttons[i].getAttribute("data-sec"), 10);
+          if (btnSec === clamped) {
+            buttons[i].classList.add("is-active");
+          } else {
+            buttons[i].classList.remove("is-active");
+          }
+        }
+        rollGeneratedKey();
+      }
+
+      function applyCustomDurationFromInput() {
+        if (!el.customDurNumber || !el.customDurUnit) return;
+        var val = parseInt(el.customDurNumber.value, 10);
+        if (!Number.isFinite(val) || val < 1) {
+          val = 1;
+          el.customDurNumber.value = "1";
+        }
+        if (val > 3650) {
+          val = 3650;
+          el.customDurNumber.value = "3650";
+        }
+        var unit = el.customDurUnit.value || "h";
+        var parsedSec = parseUnitDuration(val + unit);
+        var finalSec = parsedSec !== null ? parsedSec : clampDurationSeconds(val * 3600);
+        setGeneratorDuration(finalSec, val + unit.toUpperCase());
+        showToast("ฝังเวลาในคีย์: " + formatThaiDurationLabel(finalSec));
+      }
+
+      // Strictly allow ONLY keys created in เว็บสุ่มคีย์
+      function validateAndParseKey(rawKey) {
+        var normalized = normalizeKeyDisplay(rawKey);
+        if (!normalized) {
+          return {
+            ok: false,
+            error: "กรุณากรอกหรือวางคีย์ที่สร้างจาก เว็บสุ่มคีย์ ก่อนใช้งาน"
+          };
+        }
+
+        var issuedRecord = state.issuedKeys[normalized];
+        if (!issuedRecord || typeof issuedRecord !== "object") {
+          return {
+            ok: false,
+            error: "คีย์นี้ไม่ได้สร้างจาก เว็บสุ่มคีย์ กรุณากดปุ่ม 'เว็บสุ่มคีย์' เพื่อสร้างคีย์ก่อน"
+          };
+        }
+
+        var extracted = extractDurationFromKey(normalized);
+        var durationSec = null;
+        var sourceText = "";
+
+        if (extracted.explicit && extracted.seconds !== null) {
+          durationSec = clampDurationSeconds(extracted.seconds);
+          sourceText = "กำหนดเวลาจากคีย์: " + formatThaiDurationLabel(durationSec) + " (" + formatCountdownHMS(durationSec) + ")";
+        } else if (typeof issuedRecord.seconds === "number" && issuedRecord.seconds > 0) {
+          durationSec = clampDurationSeconds(issuedRecord.seconds);
+          sourceText = "กำหนดเวลาจากคีย์: " + formatThaiDurationLabel(durationSec) + " (" + formatCountdownHMS(durationSec) + ")";
+        }
+
+        if (!durationSec || durationSec < 1) {
+          return {
+            ok: false,
+            error: "ไม่พบระยะเวลาที่ถูกต้องในคีย์ กรุณาสร้างคีย์ใหม่จาก เว็บสุ่มคีย์"
+          };
+        }
+
+        return {
+          ok: true,
+          key: normalized,
+          seconds: durationSec,
+          sourceLabel: sourceText
+        };
+      }
+
+      function saveSessionStorage() {
+        try {
+          var payload = {
+            viewMode: state.viewMode,
+            batchMode: state.batchMode,
+            activeKey: state.activeKey,
+            activeSourceLabel: state.activeSourceLabel,
+            remainingSeconds: state.remainingSeconds,
+            targetEndTimeMs: state.targetEndTimeMs,
+            running: state.running
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        } catch (err) {
+          // Ignore storage issues safely
+        }
+      }
+
+      function clearSessionStorage() {
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+        } catch (err) {
+          // Ignore storage issues safely
+        }
+      }
+
+      function stopTicker() {
+        if (state.tickerId !== null) {
+          clearInterval(state.tickerId);
+          state.tickerId = null;
+        }
+      }
+
+      function handleTimerExpired() {
+        stopTicker();
+        state.running = false;
+        state.remainingSeconds = 0;
+        state.targetEndTimeMs = null;
+        state.activeKey = "";
+        state.activeSourceLabel = "";
+        state.viewMode = "entry";
+        clearSessionStorage();
+        renderUI();
+        if (el.expiredAlertBox) {
+          el.expiredAlertBox.classList.add("is-visible");
+        }
+        showToast("ครบกำหนดเวลาของคีย์ (00:00:00) กลับสู่หน้าใส่คีย์แล้ว");
+      }
+
+      function syncCountdownFromClock() {
+        if (!state.running || !state.targetEndTimeMs) {
+          renderClockDisplay();
+          return;
+        }
+        var diffSec = Math.ceil((state.targetEndTimeMs - Date.now()) / 1000);
+        if (diffSec <= 0) {
+          handleTimerExpired();
+          return;
+        }
+        state.remainingSeconds = clampDurationSeconds(diffSec);
+        renderClockDisplay();
+      }
+
+      function ensureTicker() {
+        stopTicker();
+        state.tickerId = setInterval(function () {
+          syncCountdownFromClock();
+        }, 250);
+      }
+
+      function openVaiperPortal(notifyMsg) {
+        try {
+          var win = window.open(TARGET_PORTAL_URL, "_blank", "noopener,noreferrer");
+          if (!win) {
+            showToast(notifyMsg || "พร้อมใช้งานในเซสชัน • ลิงก์: " + TARGET_PORTAL_URL);
+          } else {
+            showToast(notifyMsg || "เปิดหน้า VaiperXIT แล้ว (เวลาคีย์ยังนับต่อตามปกติ)");
+          }
+        } catch (err) {
+          showToast(notifyMsg || "ลิงก์ปลายทาง: " + TARGET_PORTAL_URL);
+        }
+      }
+
+      function activateKeySession(parsedKeyObj, openPortalOnStart) {
+        if (!parsedKeyObj || !parsedKeyObj.ok) return;
+        stopTicker();
+        clearKeyValidationError();
+        if (el.expiredAlertBox) {
+          el.expiredAlertBox.classList.remove("is-visible");
+        }
+
+        var durationSec = clampDurationSeconds(parsedKeyObj.seconds);
+        state.activeKey = parsedKeyObj.key;
+        state.activeSourceLabel = parsedKeyObj.sourceLabel;
+        state.remainingSeconds = durationSec;
+        state.targetEndTimeMs = Date.now() + durationSec * 1000;
+        state.running = true;
+        state.viewMode = "session";
+        state.generatorOpen = false;
+
+        saveSessionStorage();
+        renderUI();
+        ensureTicker();
+
+        var toastMsg = "ใช้งานคีย์สำเร็จ (" + formatThaiDurationLabel(durationSec) + ")";
+        if (openPortalOnStart) {
+          openVaiperPortal(toastMsg);
+        } else {
+          showToast(toastMsg);
+        }
+      }
+
+      function unlockFromSingleInput() {
+        if (!el.singleKeyInput) return;
+        var result = validateAndParseKey(el.singleKeyInput.value);
+        if (!result.ok) {
+          showKeyValidationError(result.error, true);
+          return;
+        }
+        activateKeySession(result, true);
+      }
+
+      function unlockFromBatchInput() {
+        if (!el.batchKeyTextarea) return;
+        var rawText = el.batchKeyTextarea.value || "";
+        var tokens = rawText
+          .split(/[\n,]+/)
+          .map(function (item) {
+            return item.trim();
+          })
+          .filter(function (item) {
+            return item.length > 0;
+          });
+
+        if (tokens.length === 0) {
+          showKeyValidationError("กรุณากรอกหรือวางคีย์ที่สร้างจาก เว็บสุ่มคีย์ ก่อนใช้งาน", true);
+          return;
+        }
+
+        var validList = [];
+        for (var i = 0; i < tokens.length; i++) {
+          var parsed = validateAndParseKey(tokens[i]);
+          if (parsed.ok) {
+            validList.push(parsed);
+          }
+        }
+
+        if (validList.length === 0) {
+          showKeyValidationError("ไม่พบคีย์ที่สร้างจาก เว็บสุ่มคีย์ ในรายการ กรุณาสร้างคีย์ใหม่ก่อน", true);
+          return;
+        }
+
+        var firstKey = validList[0];
+        if (validList.length > 1) {
+          firstKey.sourceLabel = firstKey.sourceLabel + " • คีย์ที่ใช้งานได้ " + validList.length + " คีย์";
+        }
+        activateKeySession(firstKey, true);
+      }
+
+      function exitToKeyEntry(keepRunningInBackground) {
+        if (!keepRunningInBackground) {
+          stopTicker();
+          state.running = false;
+          state.targetEndTimeMs = null;
+          clearSessionStorage();
+        }
+        state.viewMode = "entry";
+        renderUI();
+        showToast("กลับสู่หน้าใส่คีย์แล้ว");
+      }
+
+      function renderClockDisplay() {
+        if (!el.sessionClockDisplay) return;
+        el.sessionClockDisplay.textContent = formatCountdownHMS(state.remainingSeconds);
+      }
+
+      function renderUI() {
+        var inSession = state.viewMode === "session" && Boolean(state.activeKey);
+
+        if (el.entryModeView) {
+          el.entryModeView.style.display = inSession ? "none" : "block";
+        }
+        if (el.activeSessionView) {
+          el.activeSessionView.style.display = inSession ? "block" : "none";
+        }
+
+        if (el.zumAccessPillBtn) {
+          if (inSession) {
+            el.zumAccessPillBtn.classList.add("is-inactive");
+          } else {
+            el.zumAccessPillBtn.classList.remove("is-inactive");
+          }
+        }
+
+        if (el.toggleBatchModeBtn) {
+          el.toggleBatchModeBtn.textContent = state.batchMode ? "กลับไปใส่คีย์เดียว" : "ใส่หลายคีย์ทีเดียว";
+          if (state.batchMode) {
+            el.toggleBatchModeBtn.classList.add("is-active");
+          } else {
+            el.toggleBatchModeBtn.classList.remove("is-active");
+          }
+        }
+
+        if (el.singleKeySubMode) {
+          el.singleKeySubMode.style.display = state.batchMode ? "none" : "block";
+        }
+        if (el.batchKeySubMode) {
+          el.batchKeySubMode.style.display = state.batchMode ? "block" : "none";
+        }
+
+        if (inSession) {
+          if (el.sessionKeyDisplay) {
+            el.sessionKeyDisplay.textContent = state.activeKey;
+          }
+          if (el.sessionKeySourceBadge) {
+            el.sessionKeySourceBadge.textContent =
+              state.activeSourceLabel ||
+              ("กำหนดเวลาจากคีย์: " + formatThaiDurationLabel(state.remainingSeconds) + " (" + formatCountdownHMS(state.remainingSeconds) + ")");
+          }
+          renderClockDisplay();
+        }
+
+        if (el.genModalBackdrop) {
+          if (state.generatorOpen) {
+            el.genModalBackdrop.classList.add("is-open");
+          } else {
+            el.genModalBackdrop.classList.remove("is-open");
+          }
+        }
+        if (el.openGenPillBtn) {
+          if (state.generatorOpen) {
+            el.openGenPillBtn.classList.add("is-open");
+          } else {
+            el.openGenPillBtn.classList.remove("is-open");
+          }
+        }
+      }
+
+      function copyTextWithFallback(text, successMessage) {
+        var value = String(text || "");
+        if (!value) {
+          showToast("ไม่มีข้อมูลสำหรับคัดลอก");
+          return;
+        }
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(value).then(
+            function () {
+              showToast(successMessage);
+            },
+            function () {
+              execCopyFallback(value, successMessage);
+            }
+          );
+        } else {
+          execCopyFallback(value, successMessage);
+        }
+      }
+
+      function execCopyFallback(value, successMessage) {
+        try {
+          var helper = document.createElement("textarea");
+          helper.value = value;
+          helper.setAttribute("readonly", "");
+          helper.style.position = "fixed";
+          helper.style.top = "-9999px";
+          helper.style.left = "-9999px";
+          document.body.appendChild(helper);
+          helper.focus();
+          helper.select();
+          helper.setSelectionRange(0, helper.value.length);
+          var ok = document.execCommand("copy");
+          document.body.removeChild(helper);
+          if (ok) {
+            showToast(successMessage);
+          } else {
+            showToast("คัดลอกไม่สำเร็จ กรุณาคัดลอกด้วยตนเอง");
+          }
+        } catch (err) {
+          showToast("คัดลอกไม่สำเร็จในเบราว์เซอร์นี้");
+        }
+      }
+
+      function pasteIntoTarget(targetInput) {
+        if (!targetInput) return;
+        targetInput.focus();
+
+        if (navigator.clipboard && typeof navigator.clipboard.readText === "function") {
+          navigator.clipboard.readText().then(
+            function (clipText) {
+              if (typeof clipText === "string" && clipText.trim().length > 0) {
+                targetInput.value = clipText.trim();
+                clearKeyValidationError();
+                showToast("วางคีย์เรียบร้อยแล้ว");
+              } else {
+                showToast("คลิปบอร์ดว่าง หรือแตะค้างในช่องเพื่อวาง");
+              }
+            },
+            function () {
+              showToast("แตะค้างในช่องคีย์แล้วเลือก วาง / Paste");
+            }
+          );
+        } else {
+          showToast("แตะค้างในช่องคีย์แล้วเลือก วาง / Paste");
+        }
+      }
+
+      function openGeneratorModal() {
+        state.generatorOpen = true;
+        syncGeneratedKeyView();
+        renderUI();
+      }
+
+      function closeGeneratorModal() {
+        state.generatorOpen = false;
+        renderUI();
+      }
+
+      function loadSessionStorage() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          var parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== "object") return;
+
+          state.batchMode = Boolean(parsed.batchMode);
+
+          if (parsed.viewMode === "session" && parsed.activeKey && parsed.running && parsed.targetEndTimeMs) {
+            var rem = Math.ceil((Number(parsed.targetEndTimeMs) - Date.now()) / 1000);
+            if (rem > 0) {
+              state.viewMode = "session";
+              state.activeKey = String(parsed.activeKey);
+              state.activeSourceLabel = String(parsed.activeSourceLabel || "");
+              state.remainingSeconds = clampDurationSeconds(rem);
+              state.targetEndTimeMs = Number(parsed.targetEndTimeMs);
+              state.running = true;
+            } else {
+              clearSessionStorage();
+            }
+          }
+        } catch (err) {
+          clearSessionStorage();
+        }
+      }
+
+      // Hydrate an issued key and duration passed via URL query parameters (?zum_key=...&dur=...)
+      function consumeIncomingKeyLinkParams() {
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var incomingKey = params.get("zum_key") || params.get("key") || "";
+          if (!incomingKey) return;
+          var normalized = normalizeKeyDisplay(incomingKey);
+          if (!normalized) return;
+
+          var rawDur = params.get("dur") || "";
+          var parsedDur = parseUnitDuration(rawDur);
+          if (parsedDur === null) {
+            var extracted = extractDurationFromKey(normalized);
+            if (extracted.explicit && extracted.seconds !== null) {
+              parsedDur = extracted.seconds;
+            }
+          }
+          var durationSec = clampDurationSeconds(parsedDur !== null ? parsedDur : state.genSec || 420);
+          var tag = formatCompactTag(durationSec);
+
+          state.genSec = durationSec;
+          state.genTag = tag;
+          registerGeneratedKey(normalized, durationSec, tag);
+
+          if (el.singleKeyInput) {
+            el.singleKeyInput.value = normalized;
+          }
+          state.generatedKey = normalized;
+          syncGeneratedKeyView();
+          clearKeyValidationError();
+          showToast("โหลดคีย์จากลิงก์เรียบร้อย (" + formatThaiDurationLabel(durationSec) + ")");
+        } catch (err) {
+          // Ignore malformed query string safely
+        }
+      }
+
+      function bindEvents() {
+        attachTapHandler(el.zumAccessPillBtn, function () {
+          state.generatorOpen = false;
+          if (state.viewMode === "session") {
+            exitToKeyEntry(true);
+          } else {
+            renderUI();
+            if (el.singleKeyInput) {
+              el.singleKeyInput.focus();
+            }
+          }
+        });
+
+        attachTapHandler(el.openGenPillBtn, function () {
+          openGeneratorModal();
+        });
+
+        attachTapHandler(el.closeGenModalBtn, function () {
+          closeGeneratorModal();
+        });
+
+        if (el.genModalBackdrop) {
+          el.genModalBackdrop.addEventListener("click", function (e) {
+            if (e.target === el.genModalBackdrop) {
+              closeGeneratorModal();
+            }
+          });
+        }
+
+        attachTapHandler(el.toggleBatchModeBtn, function () {
+          state.batchMode = !state.batchMode;
+          clearKeyValidationError();
+          saveSessionStorage();
+          renderUI();
+        });
+
+        if (el.singleKeyInput) {
+          el.singleKeyInput.addEventListener("input", function () {
+            clearKeyValidationError();
+          });
+          el.singleKeyInput.addEventListener("keydown", function (e) {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              bounceButton(el.singleUnlockBtn);
+              unlockFromSingleInput();
+            }
+          });
+        }
+
+        if (el.batchKeyTextarea) {
+          el.batchKeyTextarea.addEventListener("input", function () {
+            clearKeyValidationError();
+          });
+        }
+
+        attachTapHandler(el.singlePasteBtn, function () {
+          bounceButton(el.singlePasteBtn);
+          pasteIntoTarget(el.singleKeyInput);
+        });
+
+        attachTapHandler(el.batchPasteBtn, function () {
+          bounceButton(el.batchPasteBtn);
+          pasteIntoTarget(el.batchKeyTextarea);
+        });
+
+        attachTapHandler(el.singleUnlockBtn, function () {
+          bounceButton(el.singleUnlockBtn);
+          unlockFromSingleInput();
+        });
+
+        attachTapHandler(el.batchUnlockBtn, function () {
+          bounceButton(el.batchUnlockBtn);
+          unlockFromBatchInput();
+        });
+
+        attachTapHandler(el.backToKeyEntryBtn, function () {
+          exitToKeyEntry(true);
+        });
+
+        attachTapHandler(el.logoutSessionBtn, function () {
+          exitToKeyEntry(false);
+        });
+
+        attachTapHandler(el.launchViperPortalBtn, function () {
+          bounceButton(el.launchViperPortalBtn);
+          openVaiperPortal("เปิดหน้า VaiperXIT สำเร็จ (เวลาของคีย์ยังนับถอยหลังต่อเนื่อง)");
+        });
+
+        attachTapHandler(el.openPortalDirectLinkBtn, function () {
+          openVaiperPortal("เปิดลิงก์ VaiperXIT สำเร็จ");
+        });
+
+        attachTapHandler(el.downloadViperFileBtn, function () {
+          bounceButton(el.downloadViperFileBtn);
+          openVaiperPortal("เปิดหน้าดาวน์โหลดไฟล์ VaiperXXIT สำเร็จ");
+        });
+
+        var featureCards = document.querySelectorAll(".viper-feature-card");
+        for (var f = 0; f < featureCards.length; f++) {
+          (function (card) {
+            attachTapHandler(card, function () {
+              var isNowOn = !card.classList.contains("is-on");
+              if (isNowOn) {
+                card.classList.add("is-on");
+              } else {
+                card.classList.remove("is-on");
+              }
+              var labelEl = card.querySelector(".viper-feature-title");
+              var titleText = labelEl ? labelEl.textContent.trim() : card.getAttribute("data-feature");
+              showToast(titleText + (isNowOn ? " : เปิดใช้งานแล้ว" : " : ปิดใช้งานแล้ว"));
+            });
+          })(featureCards[f]);
+        }
+
+        attachTapHandler(el.copyActiveKeyBtn, function () {
+          bounceButton(el.copyActiveKeyBtn);
+          copyTextWithFallback(state.activeKey, "คัดลอกคีย์ที่ใช้งานแล้ว");
+        });
+
+        var presetButtons = document.querySelectorAll(".preset-dur-btn");
+        for (var i = 0; i < presetButtons.length; i++) {
+          (function (btn) {
+            attachTapHandler(btn, function () {
+              var sec = parseInt(btn.getAttribute("data-sec"), 10);
+              var tag = btn.getAttribute("data-tag");
+              setGeneratorDuration(sec, tag);
+              showToast("ตั้งเวลาในคีย์: " + formatThaiDurationLabel(sec));
+            });
+          })(presetButtons[i]);
+        }
+
+        attachTapHandler(el.applyCustomDurBtn, function () {
+          applyCustomDurationFromInput();
+        });
+
+        if (el.customDurNumber) {
+          el.customDurNumber.addEventListener("keydown", function (e) {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              applyCustomDurationFromInput();
+            }
+          });
+        }
+
+        attachTapHandler(el.rollNewKeyBtn, function () {
+          bounceButton(el.rollNewKeyBtn);
+          rollGeneratedKey();
+          showToast("สุ่มคีย์ใหม่เรียบร้อย (" + formatThaiDurationLabel(state.genSec) + ")");
+        });
+
+        attachTapHandler(el.sendKeyToAccessBtn, function () {
+          if (!state.generatedKey) {
+            rollGeneratedKey();
+          }
+          registerGeneratedKey(state.generatedKey, state.genSec, state.genTag);
+          clearKeyValidationError();
+
+          if (state.batchMode && el.batchKeyTextarea) {
+            var existing = el.batchKeyTextarea.value.trim();
+            el.batchKeyTextarea.value = existing ? existing + "\n" + state.generatedKey : state.generatedKey;
+          } else if (el.singleKeyInput) {
+            el.singleKeyInput.value = state.generatedKey;
+          }
+
+          closeGeneratorModal();
+          showToast("ส่งคีย์ไปที่ ZUM ACCESS KEY แล้ว");
+        });
+
+        attachTapHandler(el.copyGeneratedKeyBtn, function () {
+          bounceButton(el.copyGeneratedKeyBtn);
+          if (!state.generatedKey) {
+            rollGeneratedKey();
+          }
+          registerGeneratedKey(state.generatedKey, state.genSec, state.genTag);
+          copyTextWithFallback(state.generatedKey, "คัดลอกคีย์ที่สุ่มได้แล้ว");
+        });
+
+        attachTapHandler(el.copyGeneratedLinkBtn, function () {
+          bounceButton(el.copyGeneratedLinkBtn);
+          syncGeneratedKeyView();
+          var shareUrl = el.generatedKeyLinkInput ? el.generatedKeyLinkInput.value : buildShareableKeyLink(state.generatedKey, state.genSec);
+          copyTextWithFallback(shareUrl, "คัดลอกลิงก์คีย์แล้ว");
+        });
+
+        attachTapHandler(el.openGeneratedLinkBtn, function () {
+          syncGeneratedKeyView();
+          var shareUrl = el.generatedKeyLinkInput ? el.generatedKeyLinkInput.value : buildShareableKeyLink(state.generatedKey, state.genSec);
+          try {
+            window.open(shareUrl, "_blank", "noopener,noreferrer");
+          } catch (err) {
+            window.location.href = shareUrl;
+          }
+        });
+
+        document.addEventListener("visibilitychange", function () {
+          if (!document.hidden && state.running) {
+            syncCountdownFromClock();
+          }
+        });
+
+        window.addEventListener("focus", function () {
+          if (state.running) {
+            syncCountdownFromClock();
+          }
+        });
+      }
+
+      function init() {
+        loadIssuedKeysRegistry();
+        rollGeneratedKey();
+        bindEvents();
+        loadSessionStorage();
+        consumeIncomingKeyLinkParams();
+        renderUI();
+        if (state.viewMode === "session" && state.running) {
+          syncCountdownFromClock();
+          ensureTicker();
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
